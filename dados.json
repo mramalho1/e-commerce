@@ -1,0 +1,16 @@
+{
+    "nome1": "Nintendo Switch 2",
+    "preco1": "R$3799.99",
+    "imagem1": "<img src='img/ns2.png'width='300px'>",
+    "descricao1": "O Nintendo Switch 2 é um console híbrido de nova geração lançado em junho de 2025. Ele traz tela LCD de 7,9 polegadas com 120 Hz e HDR, chip gráfico NVIDIA com suporte a DLSS, saída 4K na dock, 256 GB de armazenamento e Joy-Cons com encaixe magnético.",
+
+    "nome2": "Play Station 5",
+    "preco2": "R$3399.99",
+    "imagem2": "<img src='img/ps5.png''width='300px'>",
+    "descricao2": "O PlayStation 5 é um console de nona geração da Sony lançado em 2020. Ele traz um SSD ultrarrápido que elimina tempos de espera, gráficos em resolução 4K até 120 FPS, tecnologia Ray Tracing e o inovador controle DualSense com gatilhos adaptáveis",
+
+    "nome3": "Xbox Series X",
+    "preco3": "R$4199.99",
+    "imagem3": "<img src='img/xbox.png'width='300px'>",
+    "descricao3": "O Xbox Series X é o console mais potente da Microsoft, projetado para oferecer resolução 4K nativa, até 120 quadros por segundo e tempos de carregamento ultrarrápidos através da tecnologia Xbox Velocity Architecture e leitor de discos Blu-ray 4K."
+}

@@ -1,0 +1,27 @@
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: aliceblue;
+}
+
+
+
+body{
+    text-align: center;
+    margin-right: 700px;
+    margin-left: 700px;
+    background-color: rgb(53, 15, 58);
+}
+
+div{
+    font-size: 30px;
+    color: aliceblue;
+}
+
+button{
+    width: 100px;
+    height: 40px;
+    border-radius: 16px;
+    background-color: aliceblue;
+}
